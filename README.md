@@ -1,1 +1,1 @@
-# brian-chin.github.io
+#  Implemented Gateway.java that parses bytes between client and server. WhoIsClient initiates the connection between the client and server and its connection TTL. TimeClient sets the standard for minimum and maximum byte length that can be read. RedisClient sets the ending CRLF that bytes needs for it to be considered a completed read. If a string is long enough to pass TimeClient but does not end in CRLF, RedisClient will signal an error.
